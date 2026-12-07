@@ -18,17 +18,17 @@ const ALLOWED_CATEGORIES = [
     {
         displayName: 'Agents',
         folderName: 'agents-apis',
-        sourceKeys: ['AGENTS', 'Agents'],
+        sourceKeys: ['AGENT'],
     },
     {
         displayName: 'AI Models',
         folderName: 'ai-models-apis',
-        sourceKeys: ['AI'],
+        sourceKeys: ['AI_AND_ML'],
     },
     {
         displayName: 'MCP Servers',
         folderName: 'mcp-servers-apis',
-        sourceKeys: ['MCP_SERVERS', 'MCP Servers'],
+        sourceKeys: ['MCP_SERVER'],
     },
 ];
 
